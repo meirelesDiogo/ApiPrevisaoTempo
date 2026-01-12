@@ -1,0 +1,77 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans',sans-serif;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(" https://picsum.photos/1920/1089?random=1");
+}
+
+.tudo{
+    background-color: black;
+    opacity: 0.8;
+    border-radius: 25px;
+    padding: 20px;
+    width: 95%;
+    max-width: 450px;
+}
+input{
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 25px;
+    font-size: 18px;
+    background-color: #7c7c7c2b;
+    color: white;
+    width: calc(100%-100px);
+}
+button{
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 50px;
+    background-color: #7c7c7c2b;
+    cursor: pointer;
+    float: right;
+}
+.imgg{
+    width: 20px;
+}
+h2{
+    color: white;
+    font-size: 28px;
+    font-weight: 300;
+}
+.main{
+    margin-top: 20px;
+
+}
+p{
+    font-size: 20px;
+    color: white;
+    margin-top: 20px;
+}
+.img{
+    display: flex;
+    margin-top: 20px;
+    
+    align-items: center;
+}
+.img p{
+    
+    margin-left: 20px;
+}
+.umidade{
+    margin-top: 20px;
+}
+
+#condicao{
+    text-transform: capitalize;
+}
